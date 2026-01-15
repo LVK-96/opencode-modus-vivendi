@@ -14,9 +14,11 @@ git clone https://github.com/LVK-96/opencode-modus-vivendi.git ~/.config/opencod
 
 2. Set the theme in your OpenCode configuration:
 
-```toml
-[tui]
-theme = "modus-vivendi"
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "theme": "modus-vivendi"
+}
 ```
 
 ## Color Palette
